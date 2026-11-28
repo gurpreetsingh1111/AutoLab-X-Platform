@@ -1,0 +1,122 @@
+import { SystemMetrics, ServiceStatus, Alert } from "@/services/monitoringService";
+
+export const mockSystemMetrics: SystemMetrics = {
+  cpuUsage: 37,
+  memoryUsage: 62,
+  gpuUsage: 81,
+  diskUsage: 44,
+  networkLatency: 12,
+  uptime: "18 Days 07:42:18",
+  temperature: 67,
+  powerConsumption: 1240,
+};
+
+export const mockServices: ServiceStatus[] = [
+  {
+    id: "svc-001",
+    name: "FastAPI Backend",
+    status: "healthy",
+    responseTime: 18,
+    lastChecked: "2026-07-22T15:50:00Z",
+    version: "v1.2.3",
+  },
+  {
+    id: "svc-002",
+    name: "PostgreSQL",
+    status: "healthy",
+    responseTime: 9,
+    lastChecked: "2026-07-22T15:50:00Z",
+    version: "16.3",
+  },
+  {
+    id: "svc-003",
+    name: "Neo4j Graph DB",
+    status: "healthy",
+    responseTime: 13,
+    lastChecked: "2026-07-22T15:50:00Z",
+    version: "5.2",
+  },
+  {
+    id: "svc-004",
+    name: "Redis Cache",
+    status: "healthy",
+    responseTime: 4,
+    lastChecked: "2026-07-22T15:50:00Z",
+    version: "7.2",
+  },
+  {
+    id: "svc-005",
+    name: "WebSocket Gateway",
+    status: "warning",
+    responseTime: 104,
+    lastChecked: "2026-07-22T15:49:55Z",
+    version: "v0.8.1",
+  },
+  {
+    id: "svc-006",
+    name: "Knowledge Graph Service",
+    status: "healthy",
+    responseTime: 21,
+    lastChecked: "2026-07-22T15:50:00Z",
+    version: "v1.4",
+  },
+  {
+    id: "svc-007",
+    name: "GPU Training Cluster",
+    status: "critical",
+    responseTime: 322,
+    lastChecked: "2026-07-22T15:49:40Z",
+    version: "v2.1",
+  },
+  {
+    id: "svc-008",
+    name: "Notification Service",
+    status: "healthy",
+    responseTime: 8,
+    lastChecked: "2026-07-22T15:50:00Z",
+    version: "v1.0",
+  },
+];
+
+export const mockAlerts: Alert[] = [
+  {
+    id: "alert-001",
+    title: "GPU Utilization High",
+    severity: "warning",
+    message: "GPU usage exceeded 80% for the last 15 minutes on RTX 4090 cluster.",
+    timestamp: "2026-07-22T15:45:00Z",
+    acknowledged: false,
+  },
+  {
+    id: "alert-002",
+    title: "Experiment Completed Successfully",
+    severity: "info",
+    message: "Protein Folding Optimization experiment (exp-002) completed with 99.1% accuracy.",
+    timestamp: "2026-07-22T15:32:00Z",
+    acknowledged: true,
+  },
+  {
+    id: "alert-003",
+    title: "Knowledge Graph Updated",
+    severity: "info",
+    message: "154 new scientific relationships discovered and added to the graph.",
+    timestamp: "2026-07-22T15:18:00Z",
+    acknowledged: true,
+  },
+  {
+    id: "alert-004",
+    title: "GPU Cluster Overloaded",
+    severity: "critical",
+    message: "GPU Cluster reached critical load (98%). Risk of thermal throttling.",
+    timestamp: "2026-07-22T15:48:00Z",
+    acknowledged: false,
+  },
+  {
+    id: "alert-005",
+    title: "WebSocket Latency Spike",
+    severity: "warning",
+    message: "Average WebSocket latency exceeded 100ms. Reconnection recommended.",
+    timestamp: "2026-07-22T15:26:00Z",
+    acknowledged: false,
+  },
+];
